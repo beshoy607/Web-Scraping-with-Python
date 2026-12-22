@@ -1,0 +1,13 @@
+beautifulsoup4
+jupyter
+matplotlib
+networkx
+numpy
+pandas
+plotly
+python-louvain
+requests
+scikit-learn
+seaborn
+selenium
+webdriver-manager
