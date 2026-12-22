@@ -30,7 +30,7 @@ Run the first cell to open the desktop app. The Selenium parts also need Google 
 ## Good to know
 
 - The price and rating charts in the app use randomly generated numbers, and the prices and links between products were entered by hand. They demonstrate the methods; they are not market data.
-- Wikipedia now rejects API requests that do not identify themselves, so the Wikipedia API searches can fail with error 403.
+- Wikipedia allows only a few requests a minute. Cells that make many requests wait when it asks them to, so they can take a minute or two.
 
 ## Author
 
